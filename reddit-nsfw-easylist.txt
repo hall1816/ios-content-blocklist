@@ -1,12 +1,12 @@
 [Adblock Plus 2.0]
 ! Title: Reddit NSFW Subreddit Blocklist
 ! Description: Blocks reviewed Reddit community URL paths from three public source lists.
-! Rules: 14176
+! Rules: 14175
 ! Source: RandomNSFW; accepted: 2914; rejected: 1; SHA-256: 9fb058561e73825a33507c76302ab25d5b9bf7d2a2316089b51a032b57b4ddde
 ! URL: https://raw.githubusercontent.com/dlln147/RandomNSFW/refs/heads/main/RandomNSFW
-! Source: Postpone top 5,000; accepted: 5000; rejected: 0; SHA-256: f360e84686752b16683721f16611d629bd872d10655feae69aa2dc5b8a2535d5
+! Source: Postpone top 5,000; accepted: 5000; rejected: 0; SHA-256: d0fbfdf0a1704978bbe9aca7053607c1706b933a9d405f2d2ddaa904c19ffe63
 ! URL: https://api.postpone.app/api/reddit/nsfw-subreddits/?limit=5000
-! Source: Kinky Tourist 26-part list; accepted: 12994; rejected: 0; SHA-256: 9564937372262fe05a6d3005b8e8a97aef4d0eb66a9d2e41d59bf499834cca8f
+! Source: Kinky Tourist 26-part list; accepted: 12994; rejected: 0; SHA-256: 222bd5df37dff4b386bbfe3dc900e6f0e1cc238604d0211ea9e25dcfe3827db5
 ! URL: https://thekinkytourist.com/subreddits/
 
 ||reddit.com/r/07nsfw^
@@ -40,6 +40,7 @@
 ||reddit.com/r/2008girlsgw^
 ||reddit.com/r/2008gonewild_^
 ||reddit.com/r/2008nsfw_^
+||reddit.com/r/2008nswf^
 ||reddit.com/r/209_meetups^
 ||reddit.com/r/209cheaters^
 ||reddit.com/r/209MercedSingles^
@@ -510,7 +511,7 @@
 ||reddit.com/r/anadearmas^
 ||reddit.com/r/AnadeArmasLewdd^
 ||reddit.com/r/anal^
-||reddit.com/r/ANAL_ADDICT^
+||reddit.com/r/anal_addict^
 ||reddit.com/r/anal_couple^
 ||reddit.com/r/anal_finger^
 ||reddit.com/r/anal_gifs^
@@ -705,7 +706,6 @@
 ||reddit.com/r/AriellaFerrera^
 ||reddit.com/r/arielrebel^
 ||reddit.com/r/AriettaAdamsXXX^
-||reddit.com/r/arigameplays_1998^
 ||reddit.com/r/Arilaviee^
 ||reddit.com/r/arizona_carplay^
 ||reddit.com/r/Arizona_Fun_420^
@@ -839,7 +839,7 @@
 ||reddit.com/r/asianpornonly^
 ||reddit.com/r/asianpornstars^
 ||reddit.com/r/asianpussyass^
-||reddit.com/r/AsiansAdmirer^
+||reddit.com/r/asiansadmirer^
 ||reddit.com/r/asiansandwhites^
 ||reddit.com/r/asiansdaily^
 ||reddit.com/r/AsianSexPorn^
@@ -1216,7 +1216,7 @@
 ||reddit.com/r/barelylegalteens^
 ||reddit.com/r/barelylegalteensgw^
 ||reddit.com/r/barelylegalteensluts^
-||reddit.com/r/Barista_Index^
+||reddit.com/r/barista_index^
 ||reddit.com/r/Barstoolboners2^
 ||reddit.com/r/batangaspakol^
 ||reddit.com/r/BateBrosAus^
@@ -1567,7 +1567,6 @@
 ||reddit.com/r/BigAsianCock^
 ||reddit.com/r/BigAss^
 ||reddit.com/r/BigAssAdmirer^
-||reddit.com/r/bigassaltgirls^
 ||reddit.com/r/bigassasiancamgirl^
 ||reddit.com/r/BigAssEmogirls^
 ||reddit.com/r/bigasses^
@@ -2623,7 +2622,7 @@
 ||reddit.com/r/Cervix^
 ||reddit.com/r/cfnf^
 ||reddit.com/r/cfnm^
-||reddit.com/r/CFNM_strippers^
+||reddit.com/r/cfnm_strippers^
 ||reddit.com/r/CFNMcaps^
 ||reddit.com/r/CFNMchastity^
 ||reddit.com/r/CFNMdesi^
@@ -2723,7 +2722,7 @@
 ||reddit.com/r/ChicagoBurbsMeet^
 ||reddit.com/r/ChicagoCouples^
 ||reddit.com/r/ChicagoDomsubPersonal^
-||reddit.com/r/Chicagohotwives^
+||reddit.com/r/chicagohotwives^
 ||reddit.com/r/ChicagoKinks^
 ||reddit.com/r/ChicagoMale4Male^
 ||reddit.com/r/chicagor4r^
@@ -2978,7 +2977,7 @@
 ||reddit.com/r/cocks^
 ||reddit.com/r/CocksandSocks^
 ||reddit.com/r/cocksdrippingcum^
-||reddit.com/r/cocksfrot^
+||reddit.com/r/CocksFrot^
 ||reddit.com/r/CockShowcasing^
 ||reddit.com/r/cocksinpanties^
 ||reddit.com/r/CocksInTheCar^
@@ -3653,7 +3652,6 @@
 ||reddit.com/r/DemEyesDoe^
 ||reddit.com/r/Demon_Futa^
 ||reddit.com/r/Demon_Girls^
-||reddit.com/r/demonmikaaa^
 ||reddit.com/r/DemonPorn_34^
 ||reddit.com/r/demonslayer34^
 ||reddit.com/r/DemonSlayerNSFW^
@@ -3668,6 +3666,7 @@
 ||reddit.com/r/desi_gw^
 ||reddit.com/r/desi_swingers^
 ||reddit.com/r/desiadultfusion^
+||reddit.com/r/desiarmpit^
 ||reddit.com/r/desiassspread^
 ||reddit.com/r/Desibadan^
 ||reddit.com/r/desibbwrand^
@@ -4116,7 +4115,6 @@
 ||reddit.com/r/Electroerotic^
 ||reddit.com/r/electronic_cigarette^
 ||reddit.com/r/elegantr34^
-||reddit.com/r/eleteria^
 ||reddit.com/r/elfhentai^
 ||reddit.com/r/ElfsOfTheForest^
 ||reddit.com/r/ElinHedstrom^
@@ -4394,7 +4392,6 @@
 ||reddit.com/r/Fans_Hailey_Young^
 ||reddit.com/r/fansly^
 ||reddit.com/r/Fansly411^
-||reddit.com/r/fansly_advice^
 ||reddit.com/r/fansly_girls^
 ||reddit.com/r/Fansly_Pee^
 ||reddit.com/r/FanslyAltGirls^
@@ -4827,6 +4824,7 @@
 ||reddit.com/r/foot_jois^
 ||reddit.com/r/FootCuckPoV^
 ||reddit.com/r/footdomination_^
+||reddit.com/r/footfeins^
 ||reddit.com/r/FootFetish^
 ||reddit.com/r/footfetishcuckold^
 ||reddit.com/r/footfetishtalks^
@@ -4842,6 +4840,7 @@
 ||reddit.com/r/footworship_passion^
 ||reddit.com/r/ForAdultsOnly^
 ||reddit.com/r/forced_hrt^
+||reddit.com/r/forcedbicucks^
 ||reddit.com/r/forcedbreedinghentai^
 ||reddit.com/r/forcedcreampie^
 ||reddit.com/r/forcedcreampies^
@@ -5754,7 +5753,7 @@
 ||reddit.com/r/grandpa^
 ||reddit.com/r/GrandpaLovers^
 ||reddit.com/r/GrandpasGirls^
-||reddit.com/r/Grandpasgonewild^
+||reddit.com/r/grandpasgonewild^
 ||reddit.com/r/grandrapidsgonewild^
 ||reddit.com/r/grandrapidspussy^
 ||reddit.com/r/GrandRapidsSwingers^
@@ -6543,7 +6542,7 @@
 ||reddit.com/r/HugeBoobiesGW^
 ||reddit.com/r/hugeboobs^
 ||reddit.com/r/HugeBoobsandTits^
-||reddit.com/r/HugeBoobsDeepThroats^
+||reddit.com/r/hugeboobsdeepthroats^
 ||reddit.com/r/Hugeboobshardcore^
 ||reddit.com/r/hugeboobsnatural^
 ||reddit.com/r/HUGEBOOBWORSHIP^
@@ -6691,6 +6690,7 @@
 ||reddit.com/r/imonlyfans^
 ||reddit.com/r/Impliednude^
 ||reddit.com/r/impregnation^
+||reddit.com/r/impregnationfantasies^
 ||reddit.com/r/impregnationyiff^
 ||reddit.com/r/Impregporn^
 ||reddit.com/r/ImpresssedByCum^
@@ -6709,7 +6709,7 @@
 ||reddit.com/r/incestflixxx^
 ||reddit.com/r/incesthentailegal^
 ||reddit.com/r/incestobsessed^
-||reddit.com/r/IncestRPnsfw^
+||reddit.com/r/incestrpnsfw^
 ||reddit.com/r/incestsexstories^
 ||reddit.com/r/IncestSnaps^
 ||reddit.com/r/IncestStories_Hot^
@@ -6749,7 +6749,6 @@
 ||reddit.com/r/indianhotwifejunction^
 ||reddit.com/r/indianig_of^
 ||reddit.com/r/indianinstabaddies^
-||reddit.com/r/indiannutt^
 ||reddit.com/r/indianownedwomen^
 ||reddit.com/r/indianporn^
 ||reddit.com/r/indianporndesii^
@@ -7985,7 +7984,7 @@
 ||reddit.com/r/marylandswingersr4r^
 ||reddit.com/r/MaryNabokova^
 ||reddit.com/r/Masculinechastity^
-||reddit.com/r/MasculineMaleChastity^
+||reddit.com/r/masculinemalechastity^
 ||reddit.com/r/maseratixxx^
 ||reddit.com/r/masochists^
 ||reddit.com/r/massachusettsgaysex^
@@ -8314,7 +8313,6 @@
 ||reddit.com/r/MilitaryWang^
 ||reddit.com/r/MilkerWorld^
 ||reddit.com/r/milkingdairyfarm^
-||reddit.com/r/milkingfrombehind^
 ||reddit.com/r/MilkingTableCum^
 ||reddit.com/r/milkingtableporn^
 ||reddit.com/r/milkingudders^
@@ -8440,6 +8438,7 @@
 ||reddit.com/r/mommasfriends^
 ||reddit.com/r/mommy_captions^
 ||reddit.com/r/mommy_tits^
+||reddit.com/r/mommybush^
 ||reddit.com/r/mommycock^
 ||reddit.com/r/mommydiaries^
 ||reddit.com/r/mommydom^
@@ -8496,7 +8495,6 @@
 ||reddit.com/r/MonsterMales^
 ||reddit.com/r/MonsterMatingRP^
 ||reddit.com/r/MonsterMen^
-||reddit.com/r/monstermusume^
 ||reddit.com/r/monsternipples^
 ||reddit.com/r/MonstersOnMen^
 ||reddit.com/r/MonsterTits^
@@ -8896,7 +8894,7 @@
 ||reddit.com/r/NicoleKittXXX^
 ||reddit.com/r/NicoleKopchak^
 ||reddit.com/r/NicoleMarieJeanNMJ^
-||reddit.com/r/nicolettesheanew^
+||reddit.com/r/NicoletteSheaNew^
 ||reddit.com/r/NieceWaidhofer^
 ||reddit.com/r/Niemira^
 ||reddit.com/r/NiftyTits^
@@ -8984,7 +8982,7 @@
 ||reddit.com/r/normalstuffnaked^
 ||reddit.com/r/NorthAlabamaGoneWild^
 ||reddit.com/r/NorthCarolinaDicks^
-||reddit.com/r/NorthCarolinaSwingers^
+||reddit.com/r/northcarolinaswingers^
 ||reddit.com/r/northeast_freaks^
 ||reddit.com/r/Northern_KY_Baddies^
 ||reddit.com/r/northernIlpersonals^
@@ -9658,7 +9656,7 @@
 ||reddit.com/r/PantiesStash^
 ||reddit.com/r/pantiesthongsforsale^
 ||reddit.com/r/PantiesToTheSide^
-||reddit.com/r/pantiesunderjeans^
+||reddit.com/r/PantiesUnderJeans^
 ||reddit.com/r/pantsu^
 ||reddit.com/r/panty_lines^
 ||reddit.com/r/Pantybroker^
@@ -9870,7 +9868,7 @@
 ||reddit.com/r/PetiteGoneWild^
 ||reddit.com/r/petitejav^
 ||reddit.com/r/Petitemarie^
-||reddit.com/r/petitemasterpiece^
+||reddit.com/r/petitepenetration^
 ||reddit.com/r/petiteteensgonewild^
 ||reddit.com/r/PetiteTgirl^
 ||reddit.com/r/PetiteTits^
@@ -10062,7 +10060,7 @@
 ||reddit.com/r/pnpindy^
 ||reddit.com/r/pnpplayground^
 ||reddit.com/r/pnw_4_adults^
-||reddit.com/r/PNW_4_ADULTS_HOOKUPS^
+||reddit.com/r/pnw_4_adults_hookups^
 ||reddit.com/r/PNW_ADULTSonly^
 ||reddit.com/r/PNW_Sissies^
 ||reddit.com/r/pnwforfreaksNSFW^
@@ -11005,7 +11003,7 @@
 ||reddit.com/r/SanAntonioBulls^
 ||reddit.com/r/SanAntonioM4M^
 ||reddit.com/r/SanAntonioPantyLvers^
-||reddit.com/r/sanantonioswingers^
+||reddit.com/r/SanAntonioSwingers^
 ||reddit.com/r/SanAntonioswinging^
 ||reddit.com/r/SanAntonioWomenNSFW^
 ||reddit.com/r/sandalsfetish^
@@ -11415,7 +11413,7 @@
 ||reddit.com/r/sheisonthetoilet^
 ||reddit.com/r/shelenaXXX^
 ||reddit.com/r/SheLikesItRough^
-||reddit.com/r/shelovesitdeep^
+||reddit.com/r/Shelovesitdeep^
 ||reddit.com/r/SheLovesToSuck^
 ||reddit.com/r/SheMakesHerSuck2^
 ||reddit.com/r/Shemale_Big_Cock^
@@ -11607,7 +11605,7 @@
 ||reddit.com/r/SissyCaptionDesi^
 ||reddit.com/r/sissycaptionpalace^
 ||reddit.com/r/sissycaptions^
-||reddit.com/r/SissyCaptionsHypno^
+||reddit.com/r/sissycaptionshypno^
 ||reddit.com/r/sissycaptionstories^
 ||reddit.com/r/SissyChastity^
 ||reddit.com/r/SissyCloud^
@@ -11766,7 +11764,7 @@
 ||reddit.com/r/slutsandcumdumps^
 ||reddit.com/r/slutsgonewild2k^
 ||reddit.com/r/SlutsInDresses^
-||reddit.com/r/SlutsInReddit^
+||reddit.com/r/slutsinreddit^
 ||reddit.com/r/slutslastrefuge^
 ||reddit.com/r/SlutsOfOklahoma^
 ||reddit.com/r/Slutsofonlyfans^
@@ -12129,7 +12127,7 @@
 ||reddit.com/r/standit^
 ||reddit.com/r/standupmissionary^
 ||reddit.com/r/stansadultstore^
-||reddit.com/r/starfirensfw^
+||reddit.com/r/StarFireNSFW^
 ||reddit.com/r/StarRailed^
 ||reddit.com/r/starwarsnsfw^
 ||reddit.com/r/starwarsporn1^
@@ -12457,7 +12455,7 @@
 ||reddit.com/r/TampaBiGaySluts^
 ||reddit.com/r/tampacuckcpls^
 ||reddit.com/r/tampahotties^
-||reddit.com/r/TampaSwingers^
+||reddit.com/r/tampaswingers^
 ||reddit.com/r/Tamponstringwnsfw^
 ||reddit.com/r/TanCheeks^
 ||reddit.com/r/taniabann^
@@ -13107,6 +13105,7 @@
 ||reddit.com/r/transbbws^
 ||reddit.com/r/transboobs^
 ||reddit.com/r/transbootyshaking^
+||reddit.com/r/transbreasttimelines^
 ||reddit.com/r/transbushy^
 ||reddit.com/r/transcest^
 ||reddit.com/r/transchastity^
@@ -13355,7 +13354,7 @@
 ||reddit.com/r/ultimatesurrenderkink^
 ||reddit.com/r/ultimateteases^
 ||reddit.com/r/UmaJolie^
-||reddit.com/r/UmaMusumeR34^
+||reddit.com/r/umamusumer34^
 ||reddit.com/r/Umbreon_R34^
 ||reddit.com/r/umekoj^
 ||reddit.com/r/unbirth^
@@ -13458,7 +13457,6 @@
 ||reddit.com/r/use_and_abuse_me^
 ||reddit.com/r/Used_Beauties^
 ||reddit.com/r/Used_Fucked_Pussy^
-||reddit.com/r/usedabusedsluts^
 ||reddit.com/r/usedboxers^
 ||reddit.com/r/usedpanties^
 ||reddit.com/r/UsedPanties4u^
@@ -13496,7 +13494,7 @@
 ||reddit.com/r/utter_milk^
 ||reddit.com/r/UwUgirls^
 ||reddit.com/r/UzakiNSFW^
-||reddit.com/r/Vacation_Hotel_NSFW^
+||reddit.com/r/vacation_hotel_nsfw^
 ||reddit.com/r/VacBed^
 ||reddit.com/r/Vagception^
 ||reddit.com/r/vagina^
@@ -13635,6 +13633,7 @@
 ||reddit.com/r/Vivian_Rose^
 ||reddit.com/r/VividVivka^
 ||reddit.com/r/Vixen_Bikini^
+||reddit.com/r/vixen_com^
 ||reddit.com/r/Vixen_Plus^
 ||reddit.com/r/vixen_to_blacked^
 ||reddit.com/r/Vixenaigirl^
@@ -14029,7 +14028,7 @@
 ||reddit.com/r/xxxCanelaSkin^
 ||reddit.com/r/XXXCaptionsDiverse^
 ||reddit.com/r/XXXGames^
-||reddit.com/r/xxxgermany^
+||reddit.com/r/XXXGermany^
 ||reddit.com/r/xxxhdvideos^
 ||reddit.com/r/xxxlegends^
 ||reddit.com/r/xxxpensivetastes^
@@ -14164,7 +14163,7 @@
 ||reddit.com/r/ZaawaadiX^
 ||reddit.com/r/ZaneWintersFiction^
 ||reddit.com/r/ZeldaHentaiAI^
-||reddit.com/r/ZeldaPorn^
+||reddit.com/r/zeldaporn^
 ||reddit.com/r/zeldass^
 ||reddit.com/r/ZENDAYAWORSHIPPING^
 ||reddit.com/r/zenlesszonensfw^
